@@ -4,7 +4,7 @@ Capitão: Leonor
 Estádio / Alcunha: Os Determinados
 
 No Posição Jogador
-1 GR Nome
+
 2 DD Nome
 3 DC Nome
 4 DC Nome
