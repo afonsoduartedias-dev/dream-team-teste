@@ -13,5 +13,6 @@ No Posição Jogador
 7 MC Nome
 8 MC Nome
 9 EE Nome
-10 PL Nome
-11 ED Nome
+10 PL Nomegit add .
+git commit -m "Teste de merge bloqueado"
+git push -u origin erro-bloqueio
